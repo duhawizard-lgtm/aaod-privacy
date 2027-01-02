@@ -1,141 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy — AAOD: Always On Display</title>
   <style>
-    :root {
-      --bg: #0b0d12;
-      --card: #141822;
-      --text: #e6eaf2;
-      --muted: #9aa4b2;
-      --accent: #58a6ff;
-      --border: #232a38;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      padding: 32px 16px;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    .container {
-      max-width: 780px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 32px 28px;
-    }
-    h1 {
-      margin-top: 0;
-      font-size: 1.75rem;
-      line-height: 1.25;
-    }
-    h2 {
-      margin-top: 28px;
-      font-size: 1.15rem;
-      color: var(--accent);
-    }
-    p, li {
-      color: var(--text);
-      font-size: 0.98rem;
-    }
-    .meta {
-      color: var(--muted);
-      font-size: 0.9rem;
-      margin-bottom: 24px;
-    }
-    ul {
-      padding-left: 20px;
-    }
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
-    footer {
-      margin-top: 32px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.85rem;
-    }
+    body { margin: 0; padding: 24px 16px; background: #0a0c12; color: #e2e8f0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; }
+    .card { max-width: 760px; margin: 0 auto; background: #121622; border: 1px solid #242b3d; border-radius: 18px; padding: 28px 24px; }
+    h1 { margin: 0 0 6px; font-size: 24px; color: #ffffff; }
+    .date { color: #94a3b8; font-size: 13px; margin-bottom: 22px; }
+    h2 { font-size: 17px; color: #38bdf8; margin: 22px 0 8px; }
+    p, li { font-size: 14.5px; color: #cbd5e1; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: #60a5fa; text-decoration: none; }
   </style>
 </head>
 <body>
-  <main class="container">
-    <h1>Privacy Policy</h1>
-    <p class="meta">
-      <strong>App:</strong> AAOD: Always On Display<br />
-      <strong>Developer:</strong> Abramov Digital Studio (Andrii Abramov)<br />
-      <strong>Effective Date:</strong> January 1, 2027
-    </p>
+  <div class="card">
+    <h1>Privacy Policy — AAOD: Always On Display</h1>
+    <div class="date">Effective date: January 2, 2027</div>
 
-    <p>
-      Abramov Digital Studio built the <strong>AAOD: Always On Display</strong> application as a free app.
-      This Privacy Policy explains how information is handled when you use the application.
-    </p>
+    <p>AAOD (Advanced Always On Display) is built with a privacy-first, on-device architecture. We do not require user accounts, do not display ads, do not use analytics or tracking SDKs, and do not collect, store, or sell personal data on our servers.</p>
 
-    <h2>1. Information Collection and Use</h2>
-    <p>
-      <strong>AAOD: Always On Display does not collect, store, transmit, or share any personal or sensitive user data.</strong>
-      All features, customization settings, and display functions run entirely locally on your device.
-    </p>
+    <h2>1. Permissions & On-Device Processing</h2>
     <ul>
-      <li>We do not require account registration or login.</li>
-      <li>We do not display third-party advertisements.</li>
-      <li>We do not use third-party analytics, crash-reporting, or tracking SDKs.</li>
+      <li><strong>Notification Access:</strong> Used strictly locally on your device to display notification icons, tap-to-peek previews, media controls, emergency alerts, and turn-by-turn navigation (Google Maps / Waze). Notification content is never uploaded or shared.</li>
+      <li><strong>Display Over Other Apps & Battery Optimization:</strong> Used to display the Always On Display over the lock screen and keep auto-start reliable in the background.</li>
+      <li><strong>Calendar (Optional):</strong> Read strictly on-device to show your next upcoming event within 24 hours. Calendar data never leaves your device.</li>
+      <li><strong>Approximate Location (Optional):</strong> Used only when Weather is enabled to fetch local weather forecasts without using GPS.</li>
+      <li><strong>Activity Recognition (Optional):</strong> Used strictly on-device to read your daily step count from the hardware step counter.</li>
+      <li><strong>Biometrics:</strong> Fingerprint authentication is handled exclusively by the Android system; AAOD never accesses biometric data.</li>
     </ul>
 
-    <h2>2. Device Permissions</h2>
-    <p>
-      To provide Always On Display functionality, the app may request certain Android system permissions
-      (such as Notification Access, Display over other apps, Do Not Disturb access, or Device Sensors).
-      These permissions are used strictly on your device to:
-    </p>
+    <h2>2. Third-Party Network Requests</h2>
+    <p>AAOD operates offline by default. Network requests are sent only for optional features you enable:</p>
     <ul>
-      <li>Display the clock, battery status, notification icons, and media controls while the screen is locked.</li>
-      <li>Detect pocket mode or screen state using local device sensors.</li>
-      <li>Trigger user-configured shortcuts or sound/DND toggles.</li>
+      <li><strong>Weather & Location Lookup:</strong> Anonymous requests to Open-Meteo (<code>open-meteo.com</code>), <code>wttr.in</code>, <code>ipwho.is</code> (IP-based city fallback), and BigDataCloud (reverse geocoding) to fetch weather and city name.</li>
+      <li><strong>Album Artwork Fallback:</strong> When a media player does not provide cover art locally, AAOD may request public cover images from YouTube (<code>i.ytimg.com</code>) or the iTunes Search API (<code>itunes.apple.com</code>) using only the track title/artist.</li>
+      <li><strong>Font Download:</strong> One-time download of the open-source <em>Fredericka the Great</em> font from Google Fonts / jsDelivr / GitHub, cached locally.</li>
     </ul>
-    <p>
-      Data accessed through these permissions (such as notification icons or media metadata) is processed
-      temporarily in device memory solely for on-screen display and is never logged, saved, or sent off your device.
-    </p>
 
-    <h2>3. Data Security</h2>
-    <p>
-      Because the app does not collect or transmit any personal data to external servers, your information
-      remains completely under your control on your own device.
-    </p>
+    <h2>3. Data Retention & Backups</h2>
+    <p>All settings, custom wallpapers, and charging profiles are stored locally on your device and deleted when you uninstall the app. Manual configuration backups (<code>aaod_config.json</code>) are saved only where you choose.</p>
 
-    <h2>4. Children’s Privacy</h2>
-    <p>
-      This application does not knowingly collect any personally identifiable information from children
-      or any other users.
-    </p>
+    <h2>4. Children's Privacy</h2>
+    <p>AAOD does not knowingly collect personal information from anyone, including children under 13.</p>
 
-    <h2>5. Changes to This Privacy Policy</h2>
-    <p>
-      This Privacy Policy may be updated from time to time if new features are added to the app.
-      Any updates will be posted on this page with an updated effective date.
-    </p>
-
-    <h2>6. Contact Us</h2>
-    <p>
-      If you have any questions or suggestions regarding this Privacy Policy, please contact us at:<br />
-      <a href="mailto:duhawizard@gmail.com">duhawizard@gmail.com</a>
-    </p>
-
-    <footer>
-      &copy; 2027 Abramov Digital Studio. All rights reserved.
-    </footer>
-  </main>
+    <h2>5. Contact</h2>
+    <p>If you have questions about this Privacy Policy, please contact the developer via the support email listed on the Google Play Store page for AAOD.</p>
+  </div>
 </body>
 </html>
